@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinscape · a spot-the-difference hunt</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="hud-where">
+      <div class="brand">Twin<span>scape</span></div>
+      <div id="hud-level" class="hud-level">Level 1/5 · Lighthouse Cove</div>
+    </div>
+    <div class="hud-count">
+      <div class="remaining"><b id="hud-left">5</b> <span id="hud-left-word">differences left</span></div>
+      <div id="hud-dots" class="dots"></div>
+    </div>
+    <div class="hud-stats">
+      <div class="stat"><span class="label">Score</span><b id="hud-score">0</b></div>
+      <div class="stat combo"><span class="label">Combo</span><b id="hud-combo">–</b></div>
+      <div class="stat time"><span class="label">Time</span><b id="hud-time">1:40</b></div>
+    </div>
+    <div class="timebar"><div id="hud-timefill"></div></div>
+  </header>
+  <main id="board">
+    <div class="panel"><canvas id="panel-left"></canvas><span class="tag">A</span></div>
+    <div class="panel"><canvas id="panel-right"></canvas><span class="tag">B</span></div>
+  </main>
+  <footer id="toolbar">
+    <button id="btn-hint" class="tool"><kbd>H</kbd> Hint <span id="hint-pips" class="pips"></span><i id="hint-cool" class="cool"></i></button>
+    <button id="btn-loupe" class="tool"><kbd>Z</kbd> Loupe</button>
+    <button id="btn-pause" class="tool"><kbd>P</kbd> Pause</button>
+    <button id="btn-sound" class="tool"><kbd>M</kbd> <span id="sound-label">Sound on</span></button>
+    <div class="help">Click a difference in either picture · <kbd>←↑↓→</kbd> move the crosshair · <kbd>Space</kbd> checks it</div>
+  </footer>
+  <section id="overlay" class="overlay" hidden></section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
